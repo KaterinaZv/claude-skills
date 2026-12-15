@@ -1,0 +1,10 @@
+{
+  "name": "unity",
+  "version": "0.1.0",
+  "description": "Unity / C# skills: code conventions, performance, scenes & assets, editor tooling.",
+  "author": {
+    "name": "KaterinaZv"
+  },
+  "license": "MIT",
+  "keywords": ["unity", "csharp", "gamedev", "performance"]
+}

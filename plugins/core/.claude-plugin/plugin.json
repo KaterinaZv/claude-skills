@@ -1,0 +1,10 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "Project-agnostic skills: commit messages, code review, PR descriptions, git workflow.",
+  "author": {
+    "name": "KaterinaZv"
+  },
+  "license": "MIT",
+  "keywords": ["git", "code-review", "commits", "pull-requests"]
+}
