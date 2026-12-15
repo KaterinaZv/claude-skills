@@ -1,0 +1,22 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "KaterinaZv"
+  },
+  "metadata": {
+    "description": "Universal Claude Code skills and rules: git, code review, Unity/C#.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Project-agnostic skills: commit messages, code review, PR descriptions, git workflow."
+    },
+    {
+      "name": "unity",
+      "source": "./plugins/unity",
+      "description": "Unity / C# skills: code conventions, performance, scenes & assets, editor tooling."
+    }
+  ]
+}
